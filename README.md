@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there, I'm Hasan Zahreddine 👋
 
-<!--
-**HasanZahreddine/HasanZahreddine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Software Engineering student with a passion for building scalable applications and a growing fascination with Artificial Intelligence. Currently, I’m bridging the gap between traditional software development and data-driven intelligence.
 
-Here are some ideas to get you started:
+🔭 What I’m up to
+Learning Path: I’ve officially started my Machine Learning journey, diving deep into the core ecosystem: NumPy, Pandas, Matplotlib, and Scikit-Learn.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focus: Understanding how to build predictive models and integrate them into real-world software.
+
+Academic: Completing my degree in Software Engineering and applying best practices (Clean Code, Design Patterns) to all my projects.
+
+🛠 Tech Stack
+Languages: Python, Java, C++
+
+ML Tools: NumPy, Pandas, Scikit-Learn
+
+🤝 Let's Connect: www.linkedin.com/in/hassan-zahreddine
+
+💬 Ask me about: Software architecture, my progress in ML, or the best places to find documentation.
+
+📫 Reach me at:  hassanzahreddine020@gmail.com
